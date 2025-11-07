@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Flyff Pet Timer - Dashboard (V4.3 Classic+Cloud)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <h1>Flyff Pet Timer — Dashboard</h1>
+    <div class="controls">
+      <button id="addCharBtn">+ Charakter</button>
+      <button id="exportBtn">Export</button>
+      <button id="importBtn">Import</button>
+      <button id="loginBtn">Google Sync</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="counters" class="counters hidden"></section>
+    <section id="chars" class="chars"></section>
+
+    <section id="today" class="panel">
+      <h3>📅 Heute fällig</h3>
+      <ul id="todayList"><li>Keine Einträge.</li></ul>
+    </section>
+
+    <section id="overviewPanel" class="panel hidden">
+      <h3>Übersicht (F/E/D/C/B/A)</h3>
+      <div id="tabs" class="tabs"></div>
+      <div id="tabContents" class="tabContents"></div>
+    </section>
+  </main>
+
+  <footer class="footer">Flyff Pet Timer — V4.3 Classic+Cloud</footer>
+</div>
+
+<input id="importFile" type="file" accept="application/json" style="display:none">
+
+<script src="app.js"></script>
+</body>
+</html>
